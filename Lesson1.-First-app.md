@@ -205,9 +205,9 @@ python manage.py runserver [IP]:[PORT] python manage.py runserver 0:8000
 
 `urlpatterns = [`
 
-`path(‘lesson_1/', include(‘lesson_1.urls')), path('admin/', admin.site.urls),`
+`path(‘lesson1/', include(‘lesson1.urls')), path('admin/', admin.site.urls),`
 
 `]`
 
-**Открыть ссылку http://localhost:8000/lesson_1/**
+**Открыть ссылку http://localhost:8000/lesson1/**
 
