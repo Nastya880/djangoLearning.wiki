@@ -120,11 +120,11 @@ route – атрибут функции path (или re_path) из пакета 
 * Возможность передачи строк из URL как параметров определенных типов в вызываемую функцию path('articles/<str:title>/<int:section>/', views.section, name='article-section'), при этом будет произведено соответствующее преобразование каждого параметра
 
 **ВАРИАНТЫ ШАБЛОНОВ:**
-* path('index/', views.index, name=‘index-view') # совпадет с адресами, на конце которых есть «index/».
+* path('index/', views.index, name=‘index-view') #совпадет с адресами, на конце которых есть «index/».
 
-# для возврата ответа вызовет функцию с аргументом по умолчанию request: views.index(request)
+#для возврата ответа вызовет функцию с аргументом по умолчанию request: views.index(request)
 
-* path('theory/<username>/', views.theory, name='theory') # переход на /theory/user1/ вызовет views.theory(username=‘user1’)
+* path('theory/<username>/', views.theory, name='theory') #переход на /theory/user1/ вызовет views.theory(username=‘user1’)
 
 *  path('articles/<str:title>/', views.article, name='article-detail')
 
@@ -132,9 +132,9 @@ route – атрибут функции path (или re_path) из пакета 
 
 * path('articles/<str:title>/<int:section>/', views.section, name='article-section') # articles/title1/5
 
-# вызов views.section(title=‘title1’, section=5) , где section – это обязательно int
+#вызов views.section(title=‘title1’, section=5) , где section – это обязательно int
 
-* path(‘lesson1/', include(‘lesson1.urls')) # include добавит в наш UrlConf обработку URL из lesson1.urls
+* path(‘lesson1/', include(‘lesson1.urls')) #include добавит в наш UrlConf обработку URL из lesson1.urls
 
 # 7 Использование регулярных выражений
 
